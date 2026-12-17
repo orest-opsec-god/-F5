@@ -1,5 +1,17 @@
 package homework.h06;
 
-// base
-// https://leetcode.com/problems/reverse-words-in-a-string-iii/
-public class T1 {}
+// https://leetcode.com/problems/valid-anagram/
+public class T1 {
+  public boolean isAnagram(String first, String second) {
+    if (first.length() != second.length()) return false;
+    int[] counts = new int[26];
+    for (int i = 0; i < first.length(); i++) {
+      counts[first.charAt(i) - 'a']++;
+      counts[second.charAt(i) - 'a']--;
+    }
+    for (int count : counts) {
+      if (count != 0) return false;
+    }
+    return true;
+  }
+}
