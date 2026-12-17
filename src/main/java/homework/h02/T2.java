@@ -1,5 +1,8 @@
 package homework.h02;
 
-// advanced
-// https://leetcode.com/problems/divide-two-integers/
-public class T2 {}
+// https://leetcode.com/problems/a-number-after-a-double-reversal/
+public class T2 {
+  public boolean isSameAfterReversals(int number) {
+    return number == 0 || number % 10 != 0;
+  }
+}
